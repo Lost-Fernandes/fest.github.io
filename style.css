@@ -1,0 +1,190 @@
+/* Importação de uma fonte Google para um visual mais moderno */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #ff4081; /* Rosa Vibrante */
+    --secondary-color: #3f51b5; /* Roxo/Azul Escuro */
+    --background-dark: #121212; /* Fundo Escuro */
+    --text-light: #ffffff; /* Texto Claro */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-light);
+    background-color: var(--background-dark);
+    line-height: 1.6;
+}
+
+/* Estilo do Cabeçalho/Hero */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('fundo_festa.jpg') no-repeat center center/cover;
+    /* Observação: Substitua 'fundo_festa.jpg' pela sua imagem! */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 4em;
+    margin-bottom: 0.5em;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content p {
+    font-size: 1.5em;
+    margin-bottom: 2em;
+}
+
+/* Botão CTA (Call to Action) */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ff6e9a; /* Rosa mais claro no hover */
+}
+
+/* Estilo das Seções */
+.section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+}
+
+/* Seção de Detalhes */
+.details-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.detail-item {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    width: 30%; /* Ajuste para responsividade */
+    min-width: 250px;
+}
+
+.detail-item h3 {
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+/* Seção de Contagem Regressiva */
+.countdown-bg {
+    background-color: var(--secondary-color);
+}
+
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.time-box {
+    background-color: #121212;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time-box span:first-child {
+    font-size: 3em;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.time-box span:last-child {
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Seção de Atrações */
+.attractions-list {
+    list-style: none;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.attractions-list li {
+    background-color: #1e1e1e;
+    margin: 15px 0;
+    padding: 15px;
+    border-left: 5px solid var(--primary-color);
+    text-align: left;
+    border-radius: 5px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
+
+/* Responsividade (Para telas menores) */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5em;
+    }
+
+    .hero-content p {
+        font-size: 1.2em;
+    }
+
+    .details-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .detail-item {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .countdown-timer {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .time-box {
+        min-width: 80px;
+    }
+
+    .time-box span:first-child {
+        font-size: 2em;
+    }
+}
